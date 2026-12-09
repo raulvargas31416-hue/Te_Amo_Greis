@@ -1,12 +1,12 @@
 // ✏️ EDITA AQUÍ: textos, fechas, fotos y mensajes. No necesitas tocar nada más.
 const CONFIG = {
-  nombre: "Greis",
+  nombre: "Greys",
   inicio: "2026-10-14T00:00:00",        // desde cuándo la amas
   cumple: { mes: 3, dia: 25 },           // su cumpleaños (25 de marzo)
 
   // Cancion unica: suena al abrir el regalo. Cambia aqui el titulo, artista o portada.
   canciones: [
-    { src: "assets/cancion.mp3", portada: "assets/portada.jpg", titulo: "Die for you my Greis", artista: "The Weeknd" }
+    { src: "assets/cancion.mp3", portada: "assets/portada.jpg", titulo: "Die for you my Greys", artista: "The Weeknd" }
   ],
   voz: "assets/mensaje.mp3",
 
@@ -18,7 +18,7 @@ const CONFIG = {
 ],
 
   carta: [
-  "Greis, hay personas que a veces llegan y lo cambian todo sin pedir permiso... y tú llegaste así: con tu risa,tu bonita forma de amar y la pureza de tu cora.",
+  "Greys, hay personas que a veces llegan y lo cambian todo sin pedir permiso... y tú llegaste así: con tu risa,tu bonita forma de amar y la pureza de tu cora.",
   "Te amo por cómo eres, por cómo luchas y por cómo haces especial hasta lo más pequeño que podamos tener, me inspiras, me acompañas y me haces querer ser mejor cada día y lo hare por ti.",
   "No debe haber motivo como fecha para celebrar pero hoy celebro tu vida y todo lo maravilloso que eres. En verdad, gracias por existir y por hacer mi mundo mucho más bonito <3."
 ],
@@ -53,7 +53,7 @@ const CONFIG = {
   [
     "estés triste",
     "Para cuando el corazón pese",
-    "Mi amor, si abriste esta carta es porque quizás hoy no ha sido un día fácil y yo mas que nadie, quisiera estar a tu lado, abrazarte muy fuerte y quedarme contigo hasta que te sientas un poquito mejor. No tienes que fingir una sonrisa conmigo ni contarme nada si todavía no quieres <3.\n\nHay días en los que todo parece demasiado, y en esos momentos quiero que recuerdes lo mucho que vales para mí, iiincluso en tus días más difíciles, sigues siendo la misma persona maravillosa que admiro y amo. Si quieres date el tiempo que necesites.\n\nOjalá pudiera dejarte unos lirios, tu helado favorito y un abrazo de esos que dicen más que mil palabras. Por ahora, te dejo estas palabras para que recuerdes que tienes a alguien que quiere acompañarte. Y claro... cuando quieras hablar, te escucharé; si prefieres silencio, también está bien.\n\nTe amo muchísimo, Greis. Aquí tienes un abrazo enorme, de esos que no quisiera soltar <3."
+    "Mi amor, si abriste esta carta es porque quizás hoy no ha sido un día fácil y yo mas que nadie, quisiera estar a tu lado, abrazarte muy fuerte y quedarme contigo hasta que te sientas un poquito mejor. No tienes que fingir una sonrisa conmigo ni contarme nada si todavía no quieres <3.\n\nHay días en los que todo parece demasiado, y en esos momentos quiero que recuerdes lo mucho que vales para mí, iiincluso en tus días más difíciles, sigues siendo la misma persona maravillosa que admiro y amo. Si quieres date el tiempo que necesites.\n\nOjalá pudiera dejarte unos lirios, tu helado favorito y un abrazo de esos que dicen más que mil palabras. Por ahora, te dejo estas palabras para que recuerdes que tienes a alguien que quiere acompañarte. Y claro... cuando quieras hablar, te escucharé; si prefieres silencio, también está bien.\n\nTe amo muchísimo, Greys. Aquí tienes un abrazo enorme, de esos que no quisiera soltar <3."
   ],
   [
     "me extrañes",
@@ -63,12 +63,12 @@ const CONFIG = {
   [
     "estés molesta",
     "Para cuando necesites tu espacio",
-    "Greis, si hoy estás molesta, quiero comenzar diciéndote que respeto cómo te sientes, no se que pueda haber echo aun asi; sé que no te gusta que te estén molestando cuando necesitas calma, y quiero aprender a darte ese espacio sin presionarte. No tienes que contestarme de inmediato ni explicarme nada hasta que tú quieras.\n\nSi fui yo quien te hizo sentir mal, quiero escucharte de verdad, entender lo que pasó y hacerme responsable de lo que me corresponda, tu me importas más y cuidar lo nuestro que tener la razón. Cuando podamos hablar, quiero que lo hagamos con paciencia y cariño.\n\nSi fue algo fuera de nosotros, tampoco tienes que arreglarlo todo ahora. Tómate un momento para ti, haz algo que te guste o simplemente descansa. Yo respetaré tu tiempo.\n\nTe quiero también en los días difíciles; cuando quieras compañía, estaré dispuesto a escucharte y, si te apetece, a darte un abrazo."
+    "Greys, si hoy estás molesta, quiero comenzar diciéndote que respeto cómo te sientes, no se que pueda haber echo aun asi; sé que no te gusta que te estén molestando cuando necesitas calma, y quiero aprender a darte ese espacio sin presionarte. No tienes que contestarme de inmediato ni explicarme nada hasta que tú quieras.\n\nSi fui yo quien te hizo sentir mal, quiero escucharte de verdad, entender lo que pasó y hacerme responsable de lo que me corresponda, tu me importas más y cuidar lo nuestro que tener la razón. Cuando podamos hablar, quiero que lo hagamos con paciencia y cariño.\n\nSi fue algo fuera de nosotros, tampoco tienes que arreglarlo todo ahora. Tómate un momento para ti, haz algo que te guste o simplemente descansa. Yo respetaré tu tiempo.\n\nTe quiero también en los días difíciles; cuando quieras compañía, estaré dispuesto a escucharte y, si te apetece, a darte un abrazo."
   ],
   [
     "dudes de ti",
     "Para que recuerdes todo lo que vales",
-    "Mi amor, quiero que leas esto cada vez que dudes de lo que puedes hacer admiro tu fuerza para seguir, tus ganas de superarte y el esfuerzo que pones en las cosas que te importan. Sé que uno de tus sueños es terminar tu carrera universitaria, y me hace feliz imaginarte alcanzando esa meta con tu propio esfuerzo.\n\nGreis, no necesitas tener todas las respuestas ni avanzar al mismo ritmo que los demás, caaaada pequeño paso cuenta, incluso cuando parece que nadie lo nota. Mira todo lo que has sido capaz de lograr hasta ahora; esas son razones reales para sentirte orgullosa.\n\nDeseo acompañarte y celebrar tus avances, escucharte cuando algo no salga como esperabas y recordarte que tus sueños también merecen paciencia. Tú eres mucho más que una nota, un resultado o un mal día.\n\nCreo en ti, Greis. Y me encantaría verte reconocer la persona tan capaz, inteligente y valiosa que eres."
+    "Mi amor, quiero que leas esto cada vez que dudes de lo que puedes hacer admiro tu fuerza para seguir, tus ganas de superarte y el esfuerzo que pones en las cosas que te importan. Sé que uno de tus sueños es terminar tu carrera universitaria, y me hace feliz imaginarte alcanzando esa meta con tu propio esfuerzo.\n\nGreys, no necesitas tener todas las respuestas ni avanzar al mismo ritmo que los demás, caaaada pequeño paso cuenta, incluso cuando parece que nadie lo nota. Mira todo lo que has sido capaz de lograr hasta ahora; esas son razones reales para sentirte orgullosa.\n\nDeseo acompañarte y celebrar tus avances, escucharte cuando algo no salga como esperabas y recordarte que tus sueños también merecen paciencia. Tú eres mucho más que una nota, un resultado o un mal día.\n\nCreo en ti, Greys. Y me encantaría verte reconocer la persona tan capaz, inteligente y valiosa que eres."
   ],
   [
     "estés feliz",
@@ -78,7 +78,7 @@ const CONFIG = {
   [
     "te sientas sola",
     "Para acompañarte un poquito",
-    "Greis, mi amor, si hoy sientes que te falta compañía, quisiera poder sentarme a tu lado y escucharte, sin interrumpir ni intentar resolverlo todo. A veces basta con saber que alguien está dispuesto a quedarse un rato, y quiero que puedas contar conmigo de esa manera.\n\nNo tienes que ser fuerte a cada instante ni hacerlo todo por tu cuenta. Puedes buscar a las personas que te quieren, descansar o hacer una de esas manualidades que tanto disfrutas. Ojalá esta carta también te haga sentir un poco de cariño.\n\nMe gusta imaginar las cosas sencillas que podríamos hacer juntos algún día: caminar por la playa, pasear con nuestros perritos, compartir una comida o mirar el cielo en un lugar tranquilo. Son esos pequeños momentos los que me ilusionan tanto.\n\nTe mando un abrazo muy grande, mi amor. Cuando quieras compartir lo que sientes, me gustaría escucharte."
+    "Greys, mi amor, si hoy sientes que te falta compañía, quisiera poder sentarme a tu lado y escucharte, sin interrumpir ni intentar resolverlo todo. A veces basta con saber que alguien está dispuesto a quedarse un rato, y quiero que puedas contar conmigo de esa manera.\n\nNo tienes que ser fuerte a cada instante ni hacerlo todo por tu cuenta. Puedes buscar a las personas que te quieren, descansar o hacer una de esas manualidades que tanto disfrutas. Ojalá esta carta también te haga sentir un poco de cariño.\n\nMe gusta imaginar las cosas sencillas que podríamos hacer juntos algún día: caminar por la playa, pasear con nuestros perritos, compartir una comida o mirar el cielo en un lugar tranquilo. Son esos pequeños momentos los que me ilusionan tanto.\n\nTe mando un abrazo muy grande, mi amor. Cuando quieras compartir lo que sientes, me gustaría escucharte."
   ]
 ],
 
@@ -105,5 +105,5 @@ const CONFIG = {
   ],
   sorpresa: "Vale por una cita en la playa de noche, con flores y un detalle hecho a mano por mí. 🌊",
 
-  abrazo: "Aquí estoy, Greis. Cierra los ojos un momento: te estoy abrazando fuerte, fuerte. Todo va a estar bien, y no estás sola."
+  abrazo: "Aquí estoy, Greys. Cierra los ojos un momento: te estoy abrazando fuerte, fuerte. Todo va a estar bien, y no estás sola."
 };
