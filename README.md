@@ -1,6 +1,6 @@
-# Para Greis — V7 (una sola canción, optimizada para celular)
+# Para Greys — V7 (una sola canción, optimizada para celular)
 
-Esta versión parte de V6 y conserva únicamente la primera canción (Die for you my Greis — The Weeknd), su portada, las cuatro fotos, el mensaje de voz, los textos y el diseño romántico con lirios. Las otras dos canciones y sus portadas fueron retiradas. La canción se repite sin recargar su archivo. No requiere npm ni instalación de dependencias para la página.
+Esta versión parte de V6 y conserva únicamente la primera canción (Die for you my Greys — The Weeknd), su portada, las cuatro fotos, el mensaje de voz, los textos y el diseño romántico con lirios. Las otras dos canciones y sus portadas fueron retiradas. La canción se repite sin recargar su archivo. No requiere npm ni instalación de dependencias para la página.
 
 ## Abrir en el celular
 
